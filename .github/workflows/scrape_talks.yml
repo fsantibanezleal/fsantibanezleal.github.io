@@ -2,6 +2,9 @@ name: Scrape Talk Locations
 
 on:
   push:
+    # develop only: the job commits its output to the branch it runs on, and master changes only through a
+    # promotion PR (it requires one since 2026-12-05); running on master made master and develop diverge.
+    branches: [develop]
     paths:
       - 'talks/**'
       - '_talks/**'
