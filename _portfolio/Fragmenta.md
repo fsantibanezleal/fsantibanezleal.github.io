@@ -1,12 +1,17 @@
 ---
 title: "Fragmenta, Blast Fragmentation Prediction Where the Learned Arms Explain Nothing on an Unseen Site"
-date: 2026-09-10
-excerpt: "Twelve arms predict the mean fragment size of a bench blast over sixteen cases from published corpora, scored under three split protocols. Under leave-one-site-out not one of the six learned arms explains any variance (best -0.034 against a null at -0.216); the only two arms positive on a site never seen are the two with fixed coefficients, the published regression at 0.802 and Kuznetsov at 0.311. Engine: the separately published blastfrag package.<br/><img src='/images/projects/fragmenta_pipeline.svg'>"
+date: "2026-12-08"
+excerpt: "Release 0.11.001 brings the two proposed transfer methods into the main Fragmenta workflow. Their declared criteria remain unmet and benchmark values are unchanged; the update makes those verdicts visible from the introduction, guided story and benchmark."
 collection: portfolio
 tags: [drill-and-blast, fragmentation, kuz-ram, machine-learning, negative-result, mining, faena]
 ---
 
 Most learned fragmentation papers report a random split of blasts from the same site, where a model that memorises the site looks skilful. The question a mine planner needs answered is what a method knows about a site it has never seen. **Fragmenta** answers it with the same table scored three ways and a kill criterion written down before the run.
+
+![Fragmenta release diagram: the evidence protocol and the claims it rules out](/images/projects/fragmenta_transfer_verdicts.svg)
+
+In 0.11.001, the proposed pooled-rock-factor and site-centred-residual methods are visible where a reader starts and follows the guided story. Both remain refuted under their predeclared criteria; this release changes their presentation, not the benchmark values.
+
 
 ![Fragmenta, twelve arms over sixteen cases under three splits; on an unseen site only the fixed-coefficient arms stay positive](/images/projects/fragmenta_pipeline.svg)
 

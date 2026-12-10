@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 557" width="720" height="557" role="img" aria-labelledby="ti de">
+  <style>
+    svg { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .bg { stroke-width: 1; }
+    .gr { stroke-width: 0.6; }
+    .ax { stroke-width: 1; }
+    .tt { font-size: 15px; font-weight: 700; }
+    .tk { font-size: 11px; }
+    .lb { font-size: 12px; }
+    .lg { font-size: 11px; }
+    .cp { font-size: 10px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .rf { stroke-width: 1.2; stroke-dasharray: 3 4; fill: none; }
+    .bg { fill: #ffffff; stroke: #d0d7de; }
+    .gr { stroke: #d0d7de; }
+    .ax { stroke: #57606a; }
+    .tt { fill: #1f2328; }
+    .tk { fill: #57606a; }
+    .lb { fill: #1f2328; }
+    .cp { fill: #57606a; }
+    .rf { stroke: #57606a; }
+    .ls0 { stroke: #0969da; }
+    .fs0 { fill: #0969da; }
+    .ls1 { stroke: #b93785; }
+    .fs1 { fill: #b93785; }
+    .ls2 { stroke: #0a7886; }
+    .fs2 { fill: #0a7886; }
+    .ls3 { stroke: #946300; }
+    .fs3 { fill: #946300; }
+    .ls4 { stroke: #6639ba; }
+    .fs4 { fill: #6639ba; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #161b22; stroke: #30363d; }
+      .gr { stroke: #30363d; }
+      .ax { stroke: #9aa6b2; }
+      .tt { fill: #c9d1d9; }
+      .tk { fill: #9aa6b2; }
+      .lb { fill: #c9d1d9; }
+      .cp { fill: #9aa6b2; }
+      .rf { stroke: #9aa6b2; }
+      .ls0 { stroke: #58a6ff; }
+      .fs0 { fill: #58a6ff; }
+      .ls1 { stroke: #f778ba; }
+      .fs1 { fill: #f778ba; }
+      .ls2 { stroke: #3fb1c8; }
+      .fs2 { fill: #3fb1c8; }
+      .ls3 { stroke: #d29922; }
+      .fs3 { fill: #d29922; }
+      .ls4 { stroke: #d2a8ff; }
+      .fs4 { fill: #d2a8ff; }
+    }
+  </style>
+  <title id="ti">C18: economic capital by aggregation method, two correlations</title>
+  <desc id="de">Economic capital in CLP billion of the eight rows of the dependence band of C18 at one year and 99.9 percent, under the correlation of the case and under a market-credit correlation of 0.8: lower bound 118,517 million, simple sum 658,046, variance-covariance 528,106 and 568,520, Gaussian copula 491,974 and 551,569, t copula with 4, 8 and 30 degrees of freedom 552,389, 528,320, 499,128 (587,531, 577,065, 557,223 under the stress), worst case 823,332.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="719" height="556" rx="6"/>
+  <text class="tt" x="16" y="26">C18: economic capital by aggregation method, two correlations</text>
+  <clipPath id="pl"><rect x="69" y="45" width="632" height="310"/></clipPath>
+  <line class="gr" x1="74" y1="350" x2="696" y2="350"/>
+  <text class="tk" x="66" y="353.5" text-anchor="end">0</text>
+  <line class="gr" x1="74" y1="290" x2="696" y2="290"/>
+  <text class="tk" x="66" y="293.5" text-anchor="end">200</text>
+  <line class="gr" x1="74" y1="230" x2="696" y2="230"/>
+  <text class="tk" x="66" y="233.5" text-anchor="end">400</text>
+  <line class="gr" x1="74" y1="170" x2="696" y2="170"/>
+  <text class="tk" x="66" y="173.5" text-anchor="end">600</text>
+  <line class="gr" x1="74" y1="110" x2="696" y2="110"/>
+  <text class="tk" x="66" y="113.5" text-anchor="end">800</text>
+  <line class="gr" x1="74" y1="50" x2="696" y2="50"/>
+  <text class="tk" x="66" y="53.5" text-anchor="end">1000</text>
+  <text class="tk" x="115.88" y="362" text-anchor="end" transform="rotate(-45 115.88 362)">Lower bound</text>
+  <text class="tk" x="193.62" y="362" text-anchor="end" transform="rotate(-45 193.62 362)">Simple sum</text>
+  <text class="tk" x="271.38" y="362" text-anchor="end" transform="rotate(-45 271.38 362)">Variance-covariance</text>
+  <text class="tk" x="349.12" y="362" text-anchor="end" transform="rotate(-45 349.12 362)">Gaussian copula</text>
+  <text class="tk" x="426.88" y="362" text-anchor="end" transform="rotate(-45 426.88 362)">t copula, 4 d.f.</text>
+  <text class="tk" x="504.62" y="362" text-anchor="end" transform="rotate(-45 504.62 362)">t copula, 8 d.f.</text>
+  <text class="tk" x="582.38" y="362" text-anchor="end" transform="rotate(-45 582.38 362)">t copula, 30 d.f.</text>
+  <text class="tk" x="660.12" y="362" text-anchor="end" transform="rotate(-45 660.12 362)">Worst case</text>
+  <line class="ax" x1="74" y1="50" x2="74" y2="350"/>
+  <line class="ax" x1="74" y1="350" x2="696" y2="350"/>
+  <text class="lb" x="385" y="477" text-anchor="middle">Aggregation method (t copula with 4, 8 and 30 degrees of freedom)</text>
+  <text class="lb" x="16" y="200" text-anchor="middle" transform="rotate(-90 16 200)">Economic capital (CLP billion)</text>
+  <g clip-path="url(#pl)">
+  <rect class="fs0" x="81.78" y="314.44" width="30.1" height="35.56"/>
+  <rect class="fs0" x="159.53" y="152.59" width="30.1" height="197.41"/>
+  <rect class="fs0" x="237.28" y="191.57" width="30.1" height="158.43"/>
+  <rect class="fs0" x="315.02" y="202.41" width="30.1" height="147.59"/>
+  <rect class="fs0" x="392.77" y="184.28" width="30.1" height="165.72"/>
+  <rect class="fs0" x="470.52" y="191.5" width="30.1" height="158.5"/>
+  <rect class="fs0" x="548.27" y="200.26" width="30.1" height="149.74"/>
+  <rect class="fs0" x="626.02" y="103" width="30.1" height="247"/>
+  <rect class="fs1" x="112.88" y="314.44" width="30.1" height="35.56"/>
+  <rect class="fs1" x="190.62" y="152.59" width="30.1" height="197.41"/>
+  <rect class="fs1" x="268.38" y="179.44" width="30.1" height="170.56"/>
+  <rect class="fs1" x="346.12" y="184.53" width="30.1" height="165.47"/>
+  <rect class="fs1" x="423.88" y="173.74" width="30.1" height="176.26"/>
+  <rect class="fs1" x="501.62" y="176.88" width="30.1" height="173.12"/>
+  <rect class="fs1" x="579.38" y="182.83" width="30.1" height="167.17"/>
+  <rect class="fs1" x="657.12" y="103" width="30.1" height="247"/>
+  </g>
+  <rect class="fs0" x="74" y="487" width="22" height="9"/>
+  <text class="lb lg" x="102" y="495">Correlation of the case</text>
+  <rect class="fs1" x="275.8" y="487" width="22" height="9"/>
+  <text class="lb lg" x="303.8" y="495">Market-credit correlation 0.8</text>
+  <text class="cp" x="74" y="532">Source: data/derived/C18/baseline.json, sha256 2701b0c9156e</text>
+  <text class="cp" x="74" y="546">Source: data/derived/C18/t-copula-baseline.json, sha256 454119935cd6</text>
+</svg>

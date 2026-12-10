@@ -1,12 +1,17 @@
 ---
 title: "ChancaDEM, Crusher-Comminution Studio (Population-Balance Engine)"
-date: 2026-07-09
-excerpt: "An in-browser crusher-comminution studio: you set the machine, closed-side setting, eccentric throw and speed and the feed gradation, and a pure-TypeScript closed-form engine (Whiten population balance + Evertsson capacity + Bond power) computes the product gradation, throughput and power in sub-millisecond. Despite the name it does NOT run DEM: the 3D chamber is a kinematic animation. The secondary-cone lane is calibrated against 10 published HP500 surveys (Rocha et al. 2024), with a leave-one-out cross-validation that includes negative controls.<br/><img src='/images/projects/chancadem_app.png'>"
+date: "2026-12-08"
+excerpt: "The browser runs a live Whiten population-balance crusher model and replays a separate nine-run particle study produced with CrushDEM 0.9.1. Escaped spheres are excluded from product and throughput; calibration remains limited to ten published HP500 surveys."
 collection: portfolio
 tags: [mining-optimization, comminution, crushing, population-balance, whiten, evertsson, bond, cone-crusher, onnx, mining]
 ---
 
-ChancaDEM is an in-browser **crusher-comminution studio**. You set the machine, closed-side setting, eccentric throw and speed and the feed gradation, and a pure-TypeScript closed-form engine computes the product gradation, throughput and power in sub-millisecond. Despite the name it does **not** run DEM: the 3D chamber is a kinematic animation, the offline 2-D DEM tracer is unwired and unbaked, and the app says so on its Introduction page. Live at [chancadem.fasl-work.com](https://chancadem.fasl-work.com), part of the [Faena](https://faena.fasl-work.com) mining-analytics hub.
+ChancaDEM is an in-browser **crusher-comminution studio**. The live browser engine calculates product gradation, throughput and power with a closed-form Whiten population balance. Release 0.18.000 adds a separate, release-baked particle study from nine CrushDEM 0.9.1 runs; the browser replays those records but does not run DEM.
+
+Release 0.18.000 rebuilds the nine particle runs and defines escape by leaving over the jaw walls. Five runs contained eight escaped spheres (2.76 g total); these are excluded from product and throughput. Throughput moved by at most 0.06 percent while P80, net power and prior case decisions stayed unchanged. This is a replayable particle study, not plant validation.
+
+![ChancaDEM particle study from release 0.18.000](/images/projects/chancadem_dem_study.png)
+
 
 ![ChancaDEM: a Whiten population balance solved live by LU, plus Evertsson capacity and Bond power, in the browser](/images/projects/chancadem_app.png)
 
