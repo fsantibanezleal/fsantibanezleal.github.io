@@ -1,12 +1,17 @@
 ---
 title: "OreFlow, a Grinding and Separation Circuit Read as One Balance"
-date: 2026-09-26
+date: "2026-11-30"
 excerpt: "A change made in one stage of a processing plant moves every stage after it, and each area reports only its own part. OreFlow keeps the circuit as one balance: every stream carries every mineral in 63 size classes plus water, the grinding circuit is closed, and every unit closes within 1e-9. Twelve authored scenarios with 96 variants, re-solved in the browser on every control change, where the optimizer and the seeded uncertainty re-run too; 52 real ore samples and the hours of an iron-ore plant as sources. Authored scenarios, not a calibrated plant.<br/><img src='/images/projects/oreflow_pipeline.svg'>"
 collection: portfolio
 tags: [mineral-processing, grinding, flotation, mass-balance, sobol, surrogates, mining, faena]
 ---
 
 In a processing plant a change made in one stage, a finer grind or a different classifier cut, changes the results of every stage after it, and each area reports only its own part: grinding answers for throughput and energy per tonne, classification for the load it sends forward, flotation for recovery and concentrate grade. **OreFlow** links the documented relations between those stages into one open workbench, so a setting changed in one stage is followed through every stage after it.
+
+Release 0.11.001 adds an imported, size-resolved gravity-unit response. The Python and TypeScript engines compute the curve; the browser displays the result and recomputes the circuit from the active response. The browser does not calculate process results.
+
+![OreFlow size-resolved gravity-unit response from release 0.11.001](/images/projects/oreflow_gravity_response.svg)
+
 
 ![OreFlow, an authored case through a closed-circuit engine, a live workbench and baked method records](/images/projects/oreflow_pipeline.svg)
 
