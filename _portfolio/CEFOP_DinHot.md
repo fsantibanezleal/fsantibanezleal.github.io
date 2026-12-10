@@ -1,18 +1,18 @@
 ---
 title: "DinHot, a workbench for programmable light-field decisions"
 date: 2010-04-01
-excerpt: "A browser-based workbench for comparing optical-trap designs under stated assumptions. It makes the case, method, modeled device and modeled output reviewable together.<br/><img src='/images/projects/dinhot_00_cover_proposal.svg'>"
+excerpt: "DinHot 0.02.004 is a browser workbench for comparing modeled optical-trap designs under stated assumptions. Its benchmark reports efficiency, uniformity and execution limits from synthetic cases, not physical instrument measurements."
 collection: portfolio
 tags: [optics, product-engineering, simulation, technology-leadership]
 ---
 
-DinHot is a browser-based simulator and evaluator for optical trap arrays and shaped light fields. It began at CEFOP as DinHotSys, a C++ desktop tool. The current released product, 0.02.001, makes the work reviewable through a versioned pipeline and a static browser workbench.
+DinHot is a browser-based simulator and evaluator for optical trap arrays and shaped light fields. It began at CEFOP as DinHotSys, a C++ desktop tool. The current released product, 0.02.004, makes the work reviewable through a versioned pipeline and a static browser workbench.
 
 ## The decision behind the interface
 
 A method name is not enough to judge a design. The case, optical setup, device assumptions and comparison metrics all shape what the result means. I organized DinHot around those inputs so a user can see what is being compared and which evidence supports it.
 
-![The modeled bench, device response and camera-feedback loop in DinHot](/images/projects/dinhot_00_cover_proposal.svg)
+![The modeled bench, device response and camera-feedback loop in DinHot](/images/projects/dinhot_004_tradeoff_curve.png)
 
 The executive view starts from the operational problem and the handoffs around the bench, then shows the modeled proposal. These are scenarios and simulations, not a report from a physical instrument.
 
