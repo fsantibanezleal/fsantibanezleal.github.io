@@ -1,12 +1,12 @@
 ---
 title: "DinHot, a workbench for programmable light-field decisions"
-date: 2010-04-01
-excerpt: "DinHot 0.02.004 is a browser workbench for comparing modeled optical-trap designs under stated assumptions. Its benchmark reports efficiency, uniformity and execution limits from synthetic cases, not physical instrument measurements."
+date: 2026-12-08
+excerpt: "DinHot 0.02.008 is a browser workbench for comparing modeled optical-trap designs under stated assumptions. Its benchmark reports efficiency, uniformity and execution limits from synthetic cases, not physical instrument measurements."
 collection: portfolio
 tags: [optics, product-engineering, simulation, technology-leadership]
 ---
 
-DinHot is a browser-based simulator and evaluator for optical trap arrays and shaped light fields. It began at CEFOP as DinHotSys, a C++ desktop tool. The current released product, 0.02.004, makes the work reviewable through a versioned pipeline and a static browser workbench.
+DinHot is a browser-based simulator and evaluator for optical trap arrays and shaped light fields. It began at CEFOP as DinHotSys, a C++ desktop tool. The current released product, 0.02.008, makes the work reviewable through a versioned pipeline and a static browser workbench. This release corrects the B1 method label in the technical report; its data, bake, benchmark values and conclusions are unchanged. [Technical report](https://doi.org/10.5281/zenodo.24962197).
 
 ## The decision behind the interface
 
