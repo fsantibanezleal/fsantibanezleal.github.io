@@ -17,6 +17,12 @@ Release 0.18.000 rebuilds the nine particle runs and defines escape by leaving o
 
 ## The model chain
 
+## Current development, outside release 0.18.000
+
+The repository's current main branch adds three HP500 reparameterisations and a lab-jaw history-matching study using CrushDEM 0.10.0. All three candidate routes were rejected by their pre-registered acceptance criteria. These results are development evidence only: they are not included in the live 0.18.000 build, which continues to replay the nine CrushDEM 0.9.1 runs.
+
+![ChancaDEM HP500 subspace comparison across the three screened routes](/images/projects/chancadem_subspace.png)
+
 A Whiten classification-breakage population balance solved live by LU over a 28-class root-2 sieve grid, a JKMRC t10 energy-fineness law (Narayanan and Whiten 1988), an Austin, Klimpel and Luckie 1984 appearance function, an Evertsson reduced-form flow capacity with its unimodal speed hump, and Bond 1952 power, plus nip-angle geometry and regime detection. Two ONNX models run in-browser: an MLP surrogate that emulates the engine, and a denoising autoencoder over the product-gradation signature that acts as a surrogate-extrapolation guard, not a plant anomaly detector, since it is trained on the engine's own sweep.
 
 ## The data, stated plainly
