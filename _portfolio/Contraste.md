@@ -12,6 +12,10 @@ Contraste helps model owners and reviewers inspect risk-model evidence against a
 
 ## A wider validation workflow
 
+The completed December 12 app walkthroughs are available in [English](https://fasl-work.com/videos/contraste_app_en.mp4) and [Spanish](https://fasl-work.com/videos/contraste_app_es.mp4). They show the released 1.03.001 application; the broader diffusion campaign remains under separate review.
+
+![Contraste application walkthrough cover](/images/projects/contraste_app_cover_en.png)
+
 Release 1.03.000 adds methods for growth-at-risk, default-correlation estimation, e-backtests and regulatory capital calculations. Release 1.03.001 fixes a failure in the Chilean-satellites workbench, measured layout issues and contract-page coverage. It changes no methods, data or measured results.
 
 The workflow supports model review with a consistent record of assumptions, thresholds, evidence and findings. It can also run the validation battery over a reader-supplied scored sample.
